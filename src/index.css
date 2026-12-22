@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@theme {
+  /* Fonts */
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  /* Brand Palette extracted from the Zen Threading Inc. logo */
+  --color-alabaster: #faf8f5;
+  --color-linen: #f2eee7;
+  --color-espresso: #2c2623;
+  --color-obsidian: #201c1a;
+  --color-stone-muted: #5e5650;
+  --color-hairline: #e5ded3;
+
+  --color-jade: #0f5c59;
+  --color-jade-dark: #0b4644;
+  --color-jade-soft: #e6efef;
+  --color-bronze: #9b6b2e;
+  --color-gold-soft: #c9a465;
+  --color-saffron: #d97e12;
+  --color-vermilion: #c92a2a;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-alabaster);
+    color: var(--color-espresso);
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-jade);
+    outline-offset: 2px;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Soft botanical enso radial wash used delicately across hero & showcase */
+.zen-surface-glow {
+  background-image:
+    radial-gradient(ellipse 65% 55% at 78% 35%, rgba(15, 92, 89, 0.06), transparent 70%),
+    radial-gradient(ellipse 50% 45% at 22% 75%, rgba(196, 155, 87, 0.08), transparent 70%);
+}

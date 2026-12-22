@@ -1,0 +1,6 @@
+{
+  "name": "Zen Threading Inc.",
+  "description": "Precision eyebrow threading, tinting, and henna studio in Santa Ana, California at Bristol Warner Marketplace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
